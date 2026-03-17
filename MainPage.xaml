@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="calculadora.MainPage">
+
+    <VerticalStackLayout Padding="20" Spacing="10">
+
+        <Entry x:Name="Numero1"
+               Placeholder="Primer número"
+               Keyboard="Numeric"/>
+
+        <Entry x:Name="Numero2"
+               Placeholder="Segundo número"
+               Keyboard="Numeric"/>
+
+        <Label Text="Resultado:"
+               FontSize="18"/>
+
+        <Label x:Name="Resultado"
+               FontSize="24"
+               TextColor="Blue"/>
+
+        <Grid ColumnDefinitions="*,*,*,*"
+              RowDefinitions="Auto">
+
+            <Button Text="+"
+                    Grid.Column="0"
+                    Clicked="Sumar_Clicked"/>
+
+            <Button Text="-"
+                    Grid.Column="1"
+                    Clicked="Restar_Clicked"/>
+
+            <Button Text="*"
+                    Grid.Column="2"
+                    Clicked="Multiplicar_Clicked"/>
+
+            <Button Text="/"
+                    Grid.Column="3"
+                    Clicked="Dividir_Clicked"/>
+
+        </Grid>
+
+    </VerticalStackLayout>
+
+</ContentPage>
